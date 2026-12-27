@@ -30,7 +30,7 @@
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𐙚⋆.˚ ⠀bisexual⠀⠀androgyne⠀⠀}}}}$</td>
+<td>${{\color{#2a786a}\normalsize{\textsf{⠀⠀𐙚⋆.˚ ⠀bisexual⠀⠀androgyne⠀⠀}}}}$</td>
 </tr>
 </table>
 </div>
@@ -38,7 +38,7 @@
 <br>
 
 > <p align="center">
-> ${{\color{#C04C21}\Huge{\textsf{⠀⠀w2i𓈒 ⠀cudcomf⠀ }}}}$ <br>
+> ${{\color{#2a786a}\Huge{\textsf{⠀⠀w2i𓈒 ⠀cudcomf⠀ }}}}$ <br>
 
 <br>
 
