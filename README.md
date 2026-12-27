@@ -1,12 +1,4 @@
-> <div align="center"> <details>
-> <summary>${{\color{#C04C21}\tiny{\textsf{note}}}}$</summary> 
-> <br>
->
-> do not take inspo on my readme without my permission. <br>
-> best viewed on pc <br>
->
-> <br>
-> </details>
+
 
 <br><br>
 
