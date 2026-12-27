@@ -8,14 +8,14 @@
 <br><br>
 
 > <p align="center">
-> ${{\color{#2a786a}\Huge{\textsf{⠀⠀/samuraioutriders⠀⠀}}}}$ <br>
+> ${{\color{#2a786a}\Huge{\textsf{⠀⠀WILLIAM⠀⠀}}}}$ <br>
  
 <br>
 
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#2a786a}\normalsize{\textsf{⠀⠀𑣲.⠀⠀⠀⠀will⠀⠀or⠀⠀loki⠀⠀⊹ ࣪ ˖ ⠀}}}}$</td>
+<td>${{\color{#2a786a}\normalsize{\textsf{⠀⠀𑣲.⠀⠀⠀any ⠀}}}}$</td>
 </tr>
 </table>
 </div>
@@ -23,7 +23,7 @@
 <br>
 
 > <p align="center">
-> ${{\color{#2a786a}\normalsize{\textsf{ fictionkin⠀⠀⋆.˚⠀⠀  sys }}}}$ <br>
+> ${{\color{#2a786a}\normalsize{\textsf{ fictkin⠀⠀⋆.˚⠀⠀  sys }}}}$ <br>
 
 <br>
 
