@@ -38,17 +38,10 @@
 <br>
 
 > <p align="center">
-> ${{\color{#C04C21}\Huge{\textsf{⠀⠀w2i𓈒 ◌˚⠀cudcomf⠀! }}}}$ <br>
+> ${{\color{#C04C21}\Huge{\textsf{⠀⠀w2i𓈒 ⠀cudcomf⠀ }}}}$ <br>
 
 <br>
 
-<div align="center">
-<table> 
-<tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀ C+H enc 𓈒ֺ⠀⠀⠀⠀}}}}$</td>
-</tr>
-</table>
-</div>
 
 <br>
 
