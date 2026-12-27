@@ -3,11 +3,6 @@
 <br><br>
 
 <p align="center">
-<img width="700" alt="image" src="<img width="1280" height="822" alt="tumblr_38f118a6753d6d244c79d8f9d9f9c519_f71431c1_1280" src="https://github.com/user-attachments/assets/fca32754-d374-4ef4-bb47-3dad0ec510e6" />" />
-
-<br><br>
-
-<p align="center">
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
 
 <br><br>
