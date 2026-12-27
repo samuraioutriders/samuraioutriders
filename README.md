@@ -15,7 +15,7 @@
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀will⠀⠀or⠀⠀loki⠀⠀! ⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𑣲.    will⠀⠀or⠀⠀loki⠀⠀⊹ ࣪ ˖ ⠀}}}}$</td>
 </tr>
 </table>
 </div>
@@ -23,14 +23,14 @@
 <br>
 
 > <p align="center">
-> ${{\color{#C04C21}\normalsize{\textsf{ fictionkin   sys }}}}$ <br>
+> ${{\color{#C04C21}\normalsize{\textsf{ fictionkin⠀⠀⋆.˚⠀⠀  sys }}}}$ <br>
 
 <br>
 
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀ ִ❤︎⠀bisexual⠀⠀androgyne⠀⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𐙚⋆.˚ ⠀bisexual⠀⠀androgyne⠀⠀}}}}$</td>
 </tr>
 </table>
 </div>
