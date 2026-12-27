@@ -15,7 +15,7 @@
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#2a786a}\normalsize{\textsf{⠀⠀𑣲.⠀⠀⠀any ⠀}}}}$</td>
+<td>${{\color{#2a786a}\normalsize{\textsf{⠀⠀he⠀⠀𑣲.⠀⠀any ⠀}}}}$</td>
 </tr>
 </table>
 </div>
