@@ -15,7 +15,7 @@
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀will⠀⠀or⠀⠀loki⠀⠀! 𓈒ֺּׁྐ۪₍₋︨︡✿︩︪۫₋︧︠₎𓏺͚ ᩚִ۫⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀will⠀⠀or⠀⠀loki⠀⠀! ⠀}}}}$</td>
 </tr>
 </table>
 </div>
