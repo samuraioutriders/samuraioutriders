@@ -7,7 +7,7 @@
 
 <br>
     <br><sup>
-    <a href="https://spiderman-noir.atabook.org/">新BOOK</a> ⠀ ⠀<a href="https://builderman.straw.page](https://pronouns.cc/@spinneret">PRN</a> ⠀ ⠀<a href="https://colormytree.me/2026/">RENTRY</a>
+    <a href="https://spiderman-noir.atabook.org/">新BOOK</a> ⠀ ⠀<a href="https://builderman.straw.page](https://pronouns.cc/@spinneret">PRN</a> ⠀ ⠀<a href="https://rentry.co/pawful">RENTRY</a>
   </th>
   </table>
 
