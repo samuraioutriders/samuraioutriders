@@ -15,5 +15,8 @@
   <summary>
 !!!
   </summary>
-  <sup><   awards here later  </sup>
-</details>
+  <sup>   
+        ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ THANK YOU!     ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ 
+         ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎
+‎
+       ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  kin-town  ‎ ‎ ‎ ‎ ‎ ‎pt-fantastic-hall ‎ ‎ ‎ ‎ ‎ ‎pt-heavyfictkin ‎ ‎ ‎ ‎ ‎ ‎marvelous-pt ‎ ‎ ‎ ‎ ‎ ‎pt-everypony ‎ ‎ ‎ ‎ ‎ the-tempist        and more...‎
