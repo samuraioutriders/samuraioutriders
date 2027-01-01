@@ -3,7 +3,8 @@
 ⠀<table border="7" align="center">
 <tr align="center"></tr>
   <th>
-    <img width="220" height="144" alt="Screenshot 2026-11-02 205538" src="https://github.com/user-attachments/assets/25b6ee9e-ffea-4047-8726-dc0a4258f7ec" />
+    <img width="220" height="144" alt="<img width="1280" height="1616" alt="tumblr_4fe83a1462bcee30ffbe1ce3556482d2_76c0d1d5_1280" src="https://github.com/user-attachments/assets/45fa7ecf-730c-4623-a8de-63f729a86309" />
+" />
 
 <br>
     <br><sup>
