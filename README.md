@@ -13,10 +13,7 @@
 
 <details p align="center">
   <summary>
-!!!
+THANK YOU!!!
   </summary>
   <sup>   
-        ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ THANK YOU!     ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ 
-         ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎
-‎
-       ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  kin-town  ‎ ‎ ‎ ‎ ‎ ‎pt-fantastic-hall ‎ ‎ ‎ ‎ ‎ ‎pt-heavyfictkin ‎ ‎ ‎ ‎ ‎ ‎marvelous-pt ‎ ‎ ‎ ‎ ‎ ‎pt-everypony ‎ ‎ ‎ ‎ ‎ the-tempist        and more...‎
+Spiderman-Noir ‎ ‎ ‎ ‎  of ‎ ‎ ‎ ‎   kin-town  ‎ ‎ ‎ ‎ ‎ ‎pt-fantastic-hall ‎ ‎ ‎ ‎ ‎ ‎pt-heavyfictkin ‎ ‎ ‎ ‎ ‎ ‎marvelous-pt ‎ ‎ ‎ ‎ ‎ ‎pt-everypony ‎ ‎ ‎ ‎ ‎ the-tempist        and more...‎
