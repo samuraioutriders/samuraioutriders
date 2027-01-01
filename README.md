@@ -13,7 +13,7 @@
 
 <details p align="center">
   <summary>
-+
+!!!
   </summary>
   <sup><   awards here later  </sup>
 </details>
